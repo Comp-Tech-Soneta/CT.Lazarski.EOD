@@ -1,0 +1,14 @@
+<Project Sdk="Soneta.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <SonetaNUnitPackageVersion>4.4.0</SonetaNUnitPackageVersion>
+    <SonetaNUnitTestAdapterPackageVersion>6.3.0</SonetaNUnitTestAdapterPackageVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Update="Microsoft.NET.Test.Sdk" Version="18.0.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
+    <ProjectReference Include="..\CT.Lazarski.EOD\CT.Lazarski.EOD.csproj" />
+  </ItemGroup>
+</Project>

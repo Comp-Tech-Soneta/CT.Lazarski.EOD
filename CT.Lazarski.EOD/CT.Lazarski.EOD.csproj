@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Soneta.Sdk">
+	<PropertyGroup>
+		<Deterministic>false</Deterministic>
+		<TargetFramework>$(SonetaTargetFramework)</TargetFramework>
+		<Version>$(SonetaPackageVersion)</Version>
+		<Copyright>Comp-Tech © 2024 - All rights reserved</Copyright>
+		<InformationalVersion>$(SonetaPackageVersion)</InformationalVersion>
+		<FileVersion>$(SonetaPackageVersion).0</FileVersion>
+		<ProductVersion>$(SonetaPackageVersion)</ProductVersion>
+		<AssemblyVersion>$(SonetaPackageVersion)</AssemblyVersion>
+	</PropertyGroup>
+	<ItemGroup>
+	  <PackageReference Remove="System.ValueTuple" />
+	  <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DataForm xmlns="http://www.enova.pl/schema/form.xsd" Priority="100">
+	<Page CaptionHtml="Import EOD/Konfiguracja" DataContext="{new ConfigEod}">
+		<Field CaptionHtml="Adres URL API" LabelWidth="20" Width="*" EditValue="{UrlAPI}"/>
+		<Label Class="InfoLabel" CaptionHtml="Adres usługi EOD do odróżnienia np. środowiska DEMO od produkcyjnego" Width="*"></Label>
+		
+		<Field CaptionHtml="Id Feature" LabelWidth="20" Width="*" EditValue="{IdFeature}"/>
+		<Label Class="InfoLabel" CaptionHtml="Cecha, w którą będzie wstawiana wartość Id" Width="*"></Label>
+
+		<Field CaptionHtml="Barcode Feature" LabelWidth="20" Width="*" EditValue="{BarcodeFeature}"/>
+		<Label Class="InfoLabel" CaptionHtml="Cecha, w którą będzie wstawiana wartość Barcode" Width="*"></Label>
+
+		<Field CaptionHtml="Definicja" LabelWidth="20" Width="*" EditValue="{Definicja}"/>
+		<Label Class="InfoLabel" CaptionHtml="Rodzaj dokumentu który ma być tworzony dla importowanych faktur" Width="*"></Label>
+
+		<Field CaptionHtml="Klucz Api" LabelWidth="20" Width="*" EditValue="{ApiKey}"/>
+	</Page>
+</DataForm>
